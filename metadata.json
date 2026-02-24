@@ -1,0 +1,5 @@
+{
+  "name": "Academic Survey SaaS",
+  "description": "A premium academic survey web application with multi-step forms, conditional logic, and a real-time admin dashboard.",
+  "requestFramePermissions": []
+}
